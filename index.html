@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Brasa — Cozinha Artesanal Contemporânea</title>
+  <meta name="description" content="Restaurante contemporâneo de cozinha artesanal na brasa. Cortes nobres, massas ao fogo e hospitalidade sensorial.">
+  <meta name="theme-color" content="#0c0c0c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Ativa as animações (sempre); se o JS falhar, mostra tudo em 5 s */
+    document.documentElement.classList.add('js-anim');
+    setTimeout(function () { if (!window.__animReady) document.documentElement.classList.remove('js-anim'); }, 5000);
+  </script>
+</head>
+<body>
+
+<!-- Ícones (sprite SVG) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7Z" fill="currentColor"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 10h16M9 3v4M15 3v4M8 14h2M14 14h2M8 17h2M14 17h2"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3-1-3 0-6 1-9Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m12 6 1 2 2 .3-1.5 1.4.4 2.1-1.9-1-1.9 1 .4-2.1L9 8.3l2-.3Z"/><path d="m8.5 14-2 7 3-1.5L12 21l2.5-1.5 3 1.5-2-7"/></symbol>
+    <symbol id="i-chef" viewBox="0 0 24 24"><path d="M7 14v6h10v-6"/><path d="M7 14a4 4 0 1 1 1.5-7.7A4 4 0 0 1 16 5a4 4 0 0 1 1 9"/><path d="M7 17h10"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 40 12"><path d="M2 10C10 9 18 6 26 2M10 8.5c-1-3 1-5 4-6-1 3-2 5-4 6Zm6-2c0-3 2-4.5 5-5-1 2.5-2.5 4-5 5Zm-2 2.2c3-1 5.5-.5 7 1.5-3 .8-5.5.4-7-1.5Zm6-2.5c3-.8 5.5 0 7 2-3 .6-5.3 0-7-2Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5L16 14l4 1.5V19a1.5 1.5 0 0 1-1.6 1.5A16 16 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5" fill="currentColor" stroke="none"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5" stroke="#0c0c0c"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 32 28"><path d="M3 26V15C3 8 6.5 3.5 13 2l1.3 2.6C10.5 6 8.7 8.6 8.5 12H13v14Zm16 0V15c0-7 3.5-11.5 10-13l1.3 2.6C26.5 6 24.7 8.6 24.5 12H29v14Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.7c0-.9.3-1.5 1.5-1.5h1.5V4.5A20 20 0 0 0 14.3 4c-2.2 0-3.8 1.4-3.8 3.9v2.6H8v3h2.5V21Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-twitter" viewBox="0 0 24 24"><path d="M21 6.5a7 7 0 0 1-2 .6 3.5 3.5 0 0 0 1.5-2 7 7 0 0 1-2.2.9 3.5 3.5 0 0 0-6 3.2A10 10 0 0 1 5 5.5a3.5 3.5 0 0 0 1 4.7 3.4 3.4 0 0 1-1.5-.4 3.5 3.5 0 0 0 2.8 3.4 3.5 3.5 0 0 1-1.6.1 3.5 3.5 0 0 0 3.3 2.4A7 7 0 0 1 3.5 17a10 10 0 0 0 15.3-8.9A7 7 0 0 0 21 6.5Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 3h3a4.5 4.5 0 0 0 3.5 4v3a7.5 7.5 0 0 1-3.5-1.1V15a6 6 0 1 1-6-6v3.1a3 3 0 1 0 3 2.9Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </defs>
+</svg>
+
+<!-- Intro / loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__panel loader__panel--top"></div>
+  <div class="loader__panel loader__panel--bottom"></div>
+  <div class="loader__inner">
+    <div class="loader__logo"><span class="m"><span>Casa</span></span><span class="m"><span>Brasa</span></span></div>
+    <div class="loader__bar"><span></span></div>
+    <div class="loader__pct"><span id="loader-pct">0</span>%</div>
+  </div>
+</div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label" id="cursor-label"></span></div>
+<div class="ambient" aria-hidden="true"><span class="orb orb--1"></span><span class="orb orb--2"></span><span class="orb orb--3"></span></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="topo">
+  <div class="container nav__inner">
+    <a href="#topo" class="logo" aria-label="Casa Brasa — início">
+      <span>Casa</span><span>Brasa</span>
+    </a>
+
+    <nav class="nav__links" id="nav-links" aria-label="Principal">
+      <a href="#topo" class="is-active">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#cardapio">Especiais</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <span class="nav__indicator" aria-hidden="true"></span>
+    </nav>
+
+    <div class="nav__icons">
+      <button class="icon-btn" aria-label="Buscar"><svg><use href="#i-search"/></svg></button>
+      <button class="icon-btn icon-btn--bag" aria-label="Sacola de pedidos">
+        <svg><use href="#i-bag"/></svg><span class="bag-dot" id="bag-count" aria-live="polite"></span>
+      </button>
+      <button class="icon-btn" aria-label="Minha conta"><svg><use href="#i-user"/></svg></button>
+      <button class="icon-btn nav__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <canvas class="embers" id="embers" aria-hidden="true"></canvas>
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--line" data-anim="line">Cozinha de fogo vivo</p>
+        <h1 class="hero__title" data-anim="chars">Sabor Forjado<br>na <span class="accent">Brasa Viva</span></h1>
+        <div class="hero__rule" data-anim="draw"><span></span><svg class="leaf"><use href="#i-leaf"/></svg></div>
+        <p class="hero__sub" data-anim="up">Cortes nobres e massas artesanais sobre lenha de macieira, um prato por vez.</p>
+        <div class="hero__ctas" data-anim="up">
+          <a href="#cardapio" class="btn btn--solid">Pedir agora <svg><use href="#i-arrow"/></svg></a>
+          <a href="#contato" class="btn btn--ghost">Reservar mesa <svg><use href="#i-calendar"/></svg></a>
+        </div>
+        <ul class="hero__features" data-anim="stagger">
+          <li>
+            <svg class="feat-ic feat-ic--fill"><use href="#i-flame"/></svg>
+            <div><strong>Lenha<br>nobre</strong><span>Macieira e noz-pecã</span></div>
+          </li>
+          <li>
+            <svg class="feat-ic"><use href="#i-award"/></svg>
+            <div><strong>Maturação<br>própria</strong><span>Dry-aged 35 dias</span></div>
+          </li>
+          <li>
+            <svg class="feat-ic"><use href="#i-chef"/></svg>
+            <div><strong>Feito<br>à mão</strong><span>Massas do dia</span></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true" data-anim="plate">
+        <div class="plate-wrap">
+          <div class="plate" id="plate">
+            <img src="assets/img/hero-costela.webp" alt="" width="900" height="900" fetchpriority="high">
+          </div>
+        </div>
+        <div class="seal">
+          <svg class="seal__text" viewBox="0 0 200 200"><defs><path id="seal-path" d="M100,100 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0"/></defs><text><textPath href="#seal-path">FOGO VIVO • COZINHA ARTESANAL • DESDE 2024 • </textPath></text></svg>
+          <div class="seal__ring">
+            <small>Est. 2024</small>
+            <strong>Casa<br>Brasa</strong>
+            <svg class="leaf"><use href="#i-leaf"/></svg>
+          </div>
+          <p>Cozinha artesanal</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRATOS DE ASSINATURA ============ -->
+  <section class="signature" id="cardapio">
+    <span class="connector" aria-hidden="true"><i></i></span>
+    <div class="container">
+      <header class="section-head section-head--center">
+        <p class="eyebrow eyebrow--arrows" data-anim="arrows">Favoritos do chef</p>
+        <h2 class="h2" data-anim="words">Pratos de <span class="accent">Assinatura</span></h2>
+        <p class="section-head__text" data-anim="up">Seleção da nossa brasa, preparada com paciência <br>e pensada para ficar na memória.</p>
+      </header>
+
+      <div class="dish-grid" data-anim="cards">
+        <article class="dish">
+          <div class="dish__img" data-depth="40"><img src="assets/img/card-ancho.webp" alt="Ojo de bife grelhado com ervas sobre prato claro" width="500" height="400" loading="lazy"></div>
+          <h3 class="dish__name" data-depth="25">Ojo de Bife na Brasa</h3>
+          <p class="dish__desc">Black Angus maturado 35 dias, selado em lenha de macieira com mousseline de mandioca.</p>
+          <div class="dish__foot" data-depth="35"><span class="dish__price">R$ <b data-count="148">148</b></span><button class="bag-btn" data-dish="Ojo de Bife na Brasa" aria-label="Adicionar Ojo de Bife à sacola"><svg><use href="#i-bag"/></svg></button></div>
+        </article>
+        <article class="dish">
+          <div class="dish__img" data-depth="40"><img src="assets/img/card-fettuccine.webp" alt="Fettuccine com ragu, manjericão e parmesão" width="440" height="440" loading="lazy"></div>
+          <h3 class="dish__name" data-depth="25">Fettuccine ao Ragu</h3>
+          <p class="dish__desc">Massa fresca do dia com ragu de ossobuco braseado em caçarola de ferro.</p>
+          <div class="dish__foot" data-depth="35"><span class="dish__price">R$ <b data-count="98">98</b></span><button class="bag-btn" data-dish="Fettuccine ao Ragu" aria-label="Adicionar Fettuccine à sacola"><svg><use href="#i-bag"/></svg></button></div>
+        </article>
+        <article class="dish">
+          <div class="dish__img" data-depth="40"><img src="assets/img/card-polvo.webp" alt="Polvo grelhado com emulsão de páprica e batatas" width="600" height="555" loading="lazy"></div>
+          <h3 class="dish__name" data-depth="25">Polvo na Brasa</h3>
+          <p class="dish__desc">Tentáculos chamuscados na grelha basca, emulsão de páprica defumada e batatas crioulas.</p>
+          <div class="dish__foot" data-depth="35"><span class="dish__price">R$ <b data-count="115">115</b></span><button class="bag-btn" data-dish="Polvo na Brasa" aria-label="Adicionar Polvo à sacola"><svg><use href="#i-bag"/></svg></button></div>
+        </article>
+        <article class="dish">
+          <div class="dish__img" data-depth="40"><img src="assets/img/card-torta.webp" alt="Torta de cacau com raspas de laranja" width="600" height="544" loading="lazy"></div>
+          <h3 class="dish__name" data-depth="25">Torta de Cacau Defumado</h3>
+          <p class="dish__desc">Ganache 70% com fumaça de canela, caramelo salgado e laranja chamuscada.</p>
+          <div class="dish__foot" data-depth="35"><span class="dish__price">R$ <b data-count="48">48</b></span><button class="bag-btn" data-dish="Torta de Cacau Defumado" aria-label="Adicionar Torta de Cacau à sacola"><svg><use href="#i-bag"/></svg></button></div>
+        </article>
+      </div>
+
+      <div class="center" data-anim="up"><a href="#contato" class="btn btn--ghost btn--sm">Ver cardápio completo <svg><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </section>
+
+  <!-- ============ NOSSA HISTÓRIA ============ -->
+  <section class="story" id="sobre">
+    <span class="connector" aria-hidden="true"><i></i></span>
+    <div class="container story__grid">
+      <div class="story__text">
+        <p class="eyebrow" data-anim="left">Nossa história</p>
+        <h2 class="h3" data-anim="words">Fogo em <span class="accent">Cada Prato</span></h2>
+        <p class="story__p" data-anim="lines">Na Casa Brasa, acreditamos que o fogo aproxima as pessoas. Nossos cozinheiros preparam cada prato sobre lenha nobre, com ingredientes de pequenos produtores, para criar sabores que ficam.</p>
+        <p class="script" data-anim="write">Casa Brasa</p>
+        <ul class="stats" data-anim="stagger">
+          <li><strong data-count="35" data-suffix="d">35d</strong><span>Maturação dry-aged</span></li>
+          <li><strong data-count="14" data-suffix="h">14h</strong><span>Cocção da costela</span></li>
+          <li><strong data-count="450" data-suffix="°">450°</strong><span>Calor da brasa</span></li>
+        </ul>
+      </div>
+      <div class="story__media" data-anim="gallery">
+        <figure class="story__big"><img src="assets/img/story-braseiro.webp" alt="Salão da Casa Brasa com o braseiro central aceso ao fundo" width="1000" height="768" loading="lazy"></figure>
+        <figure class="story__small"><img src="assets/img/story-polvo.webp" alt="Prato de polvo servido à luz de velas" width="500" height="498" loading="lazy"></figure>
+        <figure class="story__small"><img src="assets/img/story-salao.webp" alt="Mesas de madeira do salão à meia-luz" width="500" height="370" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+  <section class="reviews">
+    <span class="connector" aria-hidden="true"><i></i></span>
+    <div class="container">
+      <header class="reviews__head">
+        <div>
+          <p class="eyebrow" data-anim="left">O que dizem nossos clientes</p>
+          <h2 class="h3 h3--wide" data-anim="words">Noites <span class="accent">Inesquecíveis</span></h2>
+        </div>
+        <div class="rating" data-anim="right">
+          <div class="rating__row">
+            <div class="avatars" aria-hidden="true"><span>MA</span><span>RP</span><span>LC</span><span>TS</span></div>
+            <div class="stars" aria-label="Nota 4,9 de 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <span class="rating__num" data-count="4.9" data-decimals="1">4.9</span>
+          </div>
+          <p>Média das avaliações (exemplo)</p>
+        </div>
+      </header>
+
+      <div class="slider" data-anim="slider">
+        <button class="slider__arrow slider__arrow--prev" aria-label="Depoimento anterior"><svg><use href="#i-chev-l"/></svg></button>
+        <div class="slider__track" id="reviews-track">
+          <!-- preenchido via js/main.js a partir do array `reviews` -->
+        </div>
+        <button class="slider__arrow slider__arrow--next" aria-label="Próximo depoimento"><svg><use href="#i-chev-r"/></svg></button>
+      </div>
+      <div class="dots" id="reviews-dots" role="tablist" aria-label="Depoimentos"></div>
+      <div class="slider__progress" aria-hidden="true"><span id="reviews-progress"></span></div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contato">
+  <div class="container footer__grid" data-anim="stagger">
+    <div class="footer__brand">
+      <a href="#topo" class="logo logo--sm" aria-label="Casa Brasa"><span>Casa</span><span>Brasa</span></a>
+      <p>Fogo vivo, tempo e ingrediente.<br>A arte da cozinha artesanal<br>servida todas as noites.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg><use href="#i-facebook"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a>
+        <a href="#" aria-label="X / Twitter"><svg><use href="#i-twitter"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg><use href="#i-tiktok"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Links rápidos</h4>
+      <ul>
+        <li><a href="#topo">Início</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#cardapio">Especiais</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col footer__contact">
+      <h4>Contato</h4>
+      <ul>
+        <li><svg><use href="#i-pin"/></svg><span>Alameda das Brasas, 480<br>Jardins — São Paulo, SP</span></li>
+        <li><svg><use href="#i-phone"/></svg><span>(11) 99999-8888</span></li>
+        <li><svg><use href="#i-mail"/></svg><span>contato@casabrasa.demo</span></li>
+        <li><svg><use href="#i-clock"/></svg><span>Ter – Dom: 12h00 – 23h30</span></li>
+      </ul>
+    </div>
+
+    <div class="footer__col footer__news">
+      <h4>Newsletter</h4>
+      <p>Receba nossos menus sazonais<br>e eventos especiais.</p>
+      <form class="newsletter" id="newsletter" novalidate>
+        <label class="sr-only" for="nl-email">E-mail</label>
+        <input id="nl-email" type="email" placeholder="Seu e-mail" required>
+        <button type="submit">Inscrever</button>
+      </form>
+      <p class="newsletter__msg" id="nl-msg" role="status"></p>
+    </div>
+  </div>
+
+  <div class="container footer__bottom" data-anim="draw-top">
+    <p>© 2026 Casa Brasa. Todos os direitos reservados. <span class="muted">Projeto demonstrativo — marca, preços e depoimentos ilustrativos.</span></p>
+    <p class="footer__legal"><a href="#">Política de Privacidade</a><span>|</span><a href="#">Termos de Uso</a></p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
